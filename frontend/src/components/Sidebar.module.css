@@ -1,0 +1,60 @@
+.sidebar {
+  background: var(--bg2);
+  display: flex; flex-direction: column;
+  overflow: hidden; border-right: 1px solid var(--border);
+}
+.section { padding: 10px 10px 8px; border-bottom: 1px solid var(--border); }
+.sectionHeader { display:flex;align-items:center;justify-content:space-between;margin-bottom:8px }
+.sectionLabel { font-family:var(--mono);font-size:8px;letter-spacing:2px;text-transform:uppercase;color:var(--text3);margin-bottom:8px }
+
+.agentCard {
+  display:flex;align-items:center;gap:8px;
+  background:var(--bg3);border:1px solid var(--border);
+  border-radius:5px;padding:8px 10px;margin-bottom:5px;
+  cursor:pointer;transition:all .15s;
+}
+.agentCard:hover { border-color:var(--border2); }
+.agentCardActive { background:var(--bg4); }
+.agentDotWrap { flex-shrink:0 }
+.agentDot { display:block;width:6px;height:6px;border-radius:50%; }
+.agentName { font-size:11px;font-weight:600;color:var(--text);margin-bottom:1px }
+.agentRole { font-family:var(--mono);font-size:9px;color:var(--text3) }
+
+.newBtn {
+  background:none;border:1px solid var(--border2);color:var(--text2);
+  width:22px;height:22px;border-radius:4px;display:flex;align-items:center;
+  justify-content:center;font-size:13px;transition:all .15s;flex-shrink:0;
+}
+.newBtn:hover { border-color:var(--accent);color:var(--accent) }
+
+.sessionList { flex:1;overflow-y:auto; }
+.empty { font-family:var(--mono);font-size:10px;color:var(--text3);padding:12px;text-align:center }
+
+.sessCard {
+  position:relative;
+  background:var(--bg3);border:1px solid var(--border);
+  border-radius:5px;padding:8px 10px;margin-bottom:5px;
+  cursor:pointer;transition:all .15s;
+}
+.sessCard:hover { border-color:var(--border2) }
+.sessCardActive { border-color:var(--accent);background:var(--bg4) }
+.sessThread { font-family:var(--mono);font-size:10px;color:var(--text2);margin-bottom:4px;font-weight:500 }
+.sessMeta { display:flex;gap:6px;align-items:center }
+.sessAgent { font-family:var(--mono);font-size:8px;color:var(--text3);letter-spacing:.5px;text-transform:uppercase }
+.sessTok { font-family:var(--mono);font-size:8px;color:var(--accent);margin-left:auto }
+.sessMsg { font-family:var(--mono);font-size:8px;color:var(--text3) }
+.delBtn {
+  position:absolute;top:6px;right:6px;
+  background:none;border:none;color:var(--text3);
+  font-size:11px;width:18px;height:18px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:3px;opacity:0;transition:all .15s;
+}
+.sessCard:hover .delBtn { opacity:1 }
+.delBtn:hover { color:var(--red);background:rgba(255,64,96,.1) }
+
+.toolLegend { padding:10px 10px 12px;border-top:1px solid var(--border) }
+.toolRow { display:flex;align-items:center;gap:7px;padding:3px 0 }
+.toolDot { width:6px;height:6px;border-radius:1px;flex-shrink:0 }
+.toolName { font-family:var(--mono);font-size:9px;color:var(--text2);flex:1 }
+.toolStatus { font-family:var(--mono);font-size:8px;letter-spacing:.5px }
